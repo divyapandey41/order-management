@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Orders-list</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!--  Navbar  -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <h1 class="logo">SnackSundari</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Menu</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="order-list.html" class="active">Orders</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Orders List  -->
+  <section class="container order-list-page">
+    <h2>My Orders</h2>
+
+    <!-- Order Card 1 -->
+    <div class="order-card">
+      <div class="order-info">
+        <p><strong>Order ID:</strong> 0001</p>
+        <p><strong>Date:</strong> 12 Sep 2025</p>
+        <p><strong>Status:</strong> <span class="status delivered">Delivered</span></p>
+      </div>
+      <div class="order-total">
+        <p><strong>Total:</strong> ₹238.35</p>
+        <a href="order-details.html?order=EB1001" class="btn-secondary">View Details</a>
+      </div>
+    </div>
+
+    <!-- Order Card 2 -->
+    <div class="order-card">
+      <div class="order-info">
+        <p><strong>Order ID:</strong> 0002</p>
+        <p><strong>Date:</strong> 10 Sep 2025</p>
+        <p><strong>Status:</strong> <span class="status pending">Preparing</span></p>
+      </div>
+      <div class="order-total">
+        <p><strong>Total:</strong> ₹179.00</p>
+        <a href="order-details.html?order=EB1002" class="btn-secondary">View Details</a>
+      </div>
+    </div>
+
+
+  </section>
+
+  <!--  Footer  -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 SnackSundari. Always fresh, always tasty.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

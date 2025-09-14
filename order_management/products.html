@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <h1 class="logo">SnackSundari</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Menu</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="order-list.html">Orders</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Product Section -->
+  <section class="container product-page">
+    <h2>Our Food Menu</h2>
+
+    <div class="product-grid">
+
+      <!-- Product Example -->
+      <div class="product-card">
+        <img src="assets/images/onion-roll.jpg" alt="Onion Roll">
+        <h3>Onion Roll</h3>
+        <p>₹49</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+      </div>
+
+      <div class="product-card">
+        <img src="assets/images/bhakharwadi.jpg" alt="Bhakharwadi">
+        <h3>Bhakharwadi</h3>
+        <p>₹89</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+      </div>
+
+      <div class="product-card">
+        <img src="assets/images/dahi-golgappa.jpg" alt="dahi-golgappa">
+        <h3>Dahi Golgappa</h3>
+        <p>₹79</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+      </div>
+
+      <div class="product-card">
+        <img src="assets/images/rice-ball.jpg" alt="Rice Ball">
+        <h3>Rice Ball</h3>
+        <p>₹59</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+</div>
+
+<div class="product-card">
+        <img src="assets/images/momos.jpg" alt="Momos">
+        <h3>Momos</h3>
+        <p>₹99</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+</div>
+
+
+<div class="product-card">
+        <img src="assets/images/manchurian.jpg" alt="Manchurian">
+        <h3>Manchurian</h3>
+        <p>₹199</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+</div>
+
+<div class="product-card">
+        <img src="assets/images/mini-samosa.jpg" alt="Mini Samosa">
+        <h3>Mini Samosa</h3>
+        <p>₹69</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+</div>
+
+<div class="product-card">
+        <img src="assets/images/white-sauce-pasta.jpg" alt="White Sauce Pasta">
+        <h3>White Sauce Pasta</h3>
+        <p>₹199</p>
+        <button class="btn-add" onclick="addToCart('Onion Roll', 49)">
+  <i class="fas fa-shopping-cart"></i> Add to Cart
+</button>
+
+</div>
+
+
+      <!-- Add more products using same structure -->
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 SnackSundari. Crispy, spicy, and always satisfying!</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+<div id="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
